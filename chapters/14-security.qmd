@@ -56,7 +56,7 @@ Business customers often ask for a **SOC 2** report, an audit of security contro
 Teams that practice this early reach the audit with their history ready: the PRs, issues, and postmortems **are** the evidence.
 
 ::: {.callout-tip title="In this repository"}
-This book's [`.gitignore`](https://github.com/Garon-Sys/saas-handbook/blob/main/.gitignore) blocks `.env` and its variants, letting only `.env.example` through. It's a pattern worth copying.
+This book's [`.gitignore`](https://github.com/Garon-Sys/saas-handbook/blob/main/.gitignore) ignores untracked `.env` and `.env.*` files, except `.env.example`. Git still tracks files that were already added.
 :::
 
 ::: {.callout-note title="Try it"}
